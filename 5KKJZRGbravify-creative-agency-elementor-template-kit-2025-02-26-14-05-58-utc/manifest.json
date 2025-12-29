@@ -1,0 +1,1067 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Bravify - Creative Agency Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Metform Contact",
+            "screenshot": "screenshots\/metform-contact.jpg",
+            "source": "templates\/metform-contact.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/metform-contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Blog",
+            "screenshot": "screenshots\/single-blog.jpg",
+            "source": "templates\/single-blog.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/single-blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Coming Soon",
+            "screenshot": "screenshots\/coming-soon.jpg",
+            "source": "templates\/coming-soon.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/coming-soon\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404 Page",
+            "screenshot": "screenshots\/404-page.jpg",
+            "source": "templates\/404-page.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/404-page\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQ",
+            "screenshot": "screenshots\/faq.jpg",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Team",
+            "screenshot": "screenshots\/our-team.jpg",
+            "source": "templates\/our-team.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/our-team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Portfolio Detail",
+            "screenshot": "screenshots\/portfolio-detail.jpg",
+            "source": "templates\/portfolio-detail.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/portfolio-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Portfolio",
+            "screenshot": "screenshots\/portfolio.jpg",
+            "source": "templates\/portfolio.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/portfolio\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services Detail",
+            "screenshot": "screenshots\/services-detail.jpg",
+            "source": "templates\/services-detail.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/services-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/template-kit\/home\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Jeg Elementor Kit",
+            "version": "2.6.11",
+            "file": "jeg-elementor-kit\/jeg-elementor-kit.php",
+            "author": "Jegtheme"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.9.1",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.25.10",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "Logo-Light.png",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/Logo-Light-800x297.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                },
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 18074,
+            "dimensions": [
+                1224,
+                455
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-G75ER7N"
+        },
+        {
+            "filename": "Logo-Dark.png",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/Logo-Dark-800x298.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 19506,
+            "dimensions": [
+                1224,
+                456
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-G75ER7N"
+        },
+        {
+            "filename": "Grid-1.png",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/Grid-1-800x456.png",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/coming-soon.json",
+                    "name": "Coming Soon"
+                },
+                {
+                    "source": "templates\/404-page.json",
+                    "name": "404 Page"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/portfolio-detail.json",
+                    "name": "Portfolio Detail"
+                },
+                {
+                    "source": "templates\/portfolio.json",
+                    "name": "Portfolio"
+                },
+                {
+                    "source": "templates\/services-detail.json",
+                    "name": "Services Detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 5634,
+            "dimensions": [
+                1800,
+                1027
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/www.freepik.com\/free-vector\/abstract-perspective-graph-pattern-grid-vector-design_51706871.htm#fromView=search&page=1&position=21&uuid=9dcceb7a-ac5e-4a55-8fb2-b7b63eb1e69f&query=line+grid"
+        },
+        {
+            "filename": "Grid.png",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/Grid-800x457.png",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/coming-soon.json",
+                    "name": "Coming Soon"
+                },
+                {
+                    "source": "templates\/404-page.json",
+                    "name": "404 Page"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/portfolio-detail.json",
+                    "name": "Portfolio Detail"
+                },
+                {
+                    "source": "templates\/portfolio.json",
+                    "name": "Portfolio"
+                },
+                {
+                    "source": "templates\/services-detail.json",
+                    "name": "Services Detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 4000,
+            "dimensions": [
+                1440,
+                822
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/www.freepik.com\/free-vector\/abstract-perspective-graph-pattern-grid-vector-design_51706871.htm#fromView=search&page=1&position=21&uuid=9dcceb7a-ac5e-4a55-8fb2-b7b63eb1e69f&query=line+grid"
+        },
+        {
+            "filename": "minimal-clothing-label-for-fashion-brands-e1739688073226.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/minimal-clothing-label-for-fashion-brands-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                }
+            ],
+            "filesize": 206696,
+            "dimensions": [
+                1200,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-MV3C63G"
+        },
+        {
+            "filename": "skincare-and-beauty-branding-e1739687472767.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/skincare-and-beauty-branding-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                }
+            ],
+            "filesize": 213909,
+            "dimensions": [
+                1440,
+                1440
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-XHYZX5T"
+        },
+        {
+            "filename": "pretty-young-woman-in-a-peaked-cap-e1739687488245.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/pretty-young-woman-in-a-peaked-cap-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 114821,
+            "dimensions": [
+                1080,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-7ADBCQU"
+        },
+        {
+            "filename": "young-man-smiling-with-sunglasses-e1739688088583.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/young-man-smiling-with-sunglasses-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 213844,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-45RBLMZ"
+        },
+        {
+            "filename": "beautiful-young-woman-in-cocktail-dress-e1739687516919.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/beautiful-young-woman-in-cocktail-dress-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 159928,
+            "dimensions": [
+                1080,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-C8K2MXK"
+        },
+        {
+            "filename": "serious-young-muscular-man-with-large-fuzzy-beard-e1739687529246.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/serious-young-muscular-man-with-large-fuzzy-beard-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 89865,
+            "dimensions": [
+                1080,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-LQRCXYG"
+        },
+        {
+            "filename": "Logo-1.png",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/Logo-1.png",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 6700,
+            "dimensions": [
+                550,
+                167
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Logo-2.png",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/Logo-2-800x147.png",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 13395,
+            "dimensions": [
+                909,
+                167
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Logo-3.png",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/Logo-3.png",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 11208,
+            "dimensions": [
+                642,
+                184
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Logo-4.png",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/Logo-4.png",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 5772,
+            "dimensions": [
+                550,
+                146
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Team-6.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/Team-6-800x847.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 69711,
+            "dimensions": [
+                1000,
+                1059
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-UK4TBSA"
+        },
+        {
+            "filename": "Team-5.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/Team-5-800x847.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 79443,
+            "dimensions": [
+                1000,
+                1059
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-V4VZ6Z3"
+        },
+        {
+            "filename": "Team-4.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/Team-4-800x847.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 63873,
+            "dimensions": [
+                1000,
+                1059
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-AS2UWGM"
+        },
+        {
+            "filename": "Team-3.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/Team-3-800x847.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 110165,
+            "dimensions": [
+                1000,
+                1059
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-MFKQUDR"
+        },
+        {
+            "filename": "Team-2.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/Team-2-800x847.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 69790,
+            "dimensions": [
+                1000,
+                1059
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-2BDUSM4"
+        },
+        {
+            "filename": "Team-1.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/Team-1-800x847.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 76448,
+            "dimensions": [
+                1000,
+                1059
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-CV5C4N8"
+        },
+        {
+            "filename": "mockup-free-Q_2jRgG8Gfs-unsplash-1.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/mockup-free-Q_2jRgG8Gfs-unsplash-1-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/portfolio-detail.json",
+                    "name": "Portfolio Detail"
+                },
+                {
+                    "source": "templates\/portfolio.json",
+                    "name": "Portfolio"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 205499,
+            "dimensions": [
+                1440,
+                960
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/a-couple-of-black-speakers-sitting-on-top-of-a-wooden-box-Q_2jRgG8Gfs"
+        },
+        {
+            "filename": "osmetic-product-branding-with-tropical-leaves-on-tan-color-background--e1739687553115.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/osmetic-product-branding-with-tropical-leaves-on-tan-color-background--800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/portfolio-detail.json",
+                    "name": "Portfolio Detail"
+                }
+            ],
+            "filesize": 186227,
+            "dimensions": [
+                960,
+                1440
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-AWT8JL5"
+        },
+        {
+            "filename": "blue-glass-bottle-with-pipette-stands-on-green-moss-black-background-cosmetics-spa-branding-mockup-e1739687567575.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/blue-glass-bottle-with-pipette-stands-on-green-moss-black-background-cosmetics-spa-branding-mockup-800x974.jpg",
+            "templates": [
+                {
+                    "source": "templates\/portfolio-detail.json",
+                    "name": "Portfolio Detail"
+                }
+            ],
+            "filesize": 97474,
+            "dimensions": [
+                1182,
+                1440
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-HMCXBZY"
+        },
+        {
+            "filename": "valeriia-miller-bDaKd5T4CVo-unsplash-1.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/valeriia-miller-bDaKd5T4CVo-unsplash-1-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/portfolio.json",
+                    "name": "Portfolio"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 158198,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/a-white-box-filled-with-white-and-pink-items-bDaKd5T4CVo"
+        },
+        {
+            "filename": "mk-2-JoMUpNRfxdw-unsplash-1.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/mk-2-JoMUpNRfxdw-unsplash-1-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/portfolio.json",
+                    "name": "Portfolio"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 201468,
+            "dimensions": [
+                1440,
+                810
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/a-cell-phone-with-a-picture-of-a-building-on-the-screen-JoMUpNRfxdw"
+        },
+        {
+            "filename": "laptop-with-ecological-landing-page-coffee-table-1.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/laptop-with-ecological-landing-page-coffee-table-1-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/portfolio.json",
+                    "name": "Portfolio"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 190903,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/www.freepik.com\/free-ai-image\/laptop-with-ecological-landing-page-coffee-table_395676260.htm#fromView=search&page=8&position=46&uuid=cd0fd668-d45d-4674-8469-aac58e1c0c52&query=landing+page"
+        },
+        {
+            "filename": "homepage-seen-laptop-screen-1.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/homepage-seen-laptop-screen-1-800x444.jpg",
+            "templates": [
+                {
+                    "source": "templates\/portfolio.json",
+                    "name": "Portfolio"
+                }
+            ],
+            "filesize": 146938,
+            "dimensions": [
+                1440,
+                799
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/www.freepik.com\/free-photo\/homepage-seen-laptop-screen_26538646.htm#fromView=search&page=5&position=21&uuid=d76d94f6-54a1-4d8d-87c5-0842b14d1337&query=Landing+Page"
+        },
+        {
+            "filename": "glenna-haug-DuNXXPScbJM-unsplash-1.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/glenna-haug-DuNXXPScbJM-unsplash-1-800x616.jpg",
+            "templates": [
+                {
+                    "source": "templates\/portfolio.json",
+                    "name": "Portfolio"
+                }
+            ],
+            "filesize": 90225,
+            "dimensions": [
+                1440,
+                1109
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/white-and-black-usb-flash-drive-DuNXXPScbJM"
+        },
+        {
+            "filename": "business-concept-text-brand-writing-on-colored-sticks-e1739687586290.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/business-concept-text-brand-writing-on-colored-sticks-800x546.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services-detail.json",
+                    "name": "Services Detail"
+                }
+            ],
+            "filesize": 195069,
+            "dimensions": [
+                1440,
+                983
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-VMAJN8S"
+        },
+        {
+            "filename": "creative-digital-development-agency-brainstorming-about-mobile-app-interface-wireframe-design-on-e1739687603249.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/creative-digital-development-agency-brainstorming-about-mobile-app-interface-wireframe-design-on-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services-detail.json",
+                    "name": "Services Detail"
+                }
+            ],
+            "filesize": 152934,
+            "dimensions": [
+                1440,
+                960
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-QDLKAFZ"
+        },
+        {
+            "filename": "brand-building-process-concept-e1739687617601.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/brand-building-process-concept-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services-detail.json",
+                    "name": "Services Detail"
+                }
+            ],
+            "filesize": 123091,
+            "dimensions": [
+                1440,
+                960
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-AKGWJE3"
+        },
+        {
+            "filename": "young-creative-team-working-together-at-computers-in-a-casual-office-seen-from-doorway-e1739687631435.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/young-creative-team-working-together-at-computers-in-a-casual-office-seen-from-doorway-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 177644,
+            "dimensions": [
+                1440,
+                960
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-2BT3M6D"
+        },
+        {
+            "filename": "agency-coworkers-discussing-new-project-on-laptop-e1739687644175.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/agency-coworkers-discussing-new-project-on-laptop-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 182567,
+            "dimensions": [
+                1440,
+                960
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-CZXJNH4"
+        },
+        {
+            "filename": "group-of-young-progressive-people-working-in-office-e1739687657934.jpg",
+            "thumbnail_url": "https:\/\/www.wordpress-dev.codeinsolution.com\/bravify\/wp-content\/uploads\/sites\/66\/2025\/02\/group-of-young-progressive-people-working-in-office-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 153384,
+            "dimensions": [
+                1440,
+                960
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-Y3PVBU2"
+        }
+    ]
+}
